@@ -1,0 +1,47 @@
+
+
+
+header{
+            /* foto redonda */
+        background-color:tan ;
+            .foto-redonda{
+                width: 250px;
+                border-radius: 50%; }
+                /* texto al lado de foto */
+            .redes{
+                display: flex;
+                align-items:normal;
+                gap: 100px;
+            }
+            font-family: Arial, Helvetica, sans-serif;
+                .linea {
+                    display: block;}
+                }
+main{
+
+            background-color:tan;}
+body{ 
+             background-color:tan; }
+            .fotos {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            }
+
+            .logos {
+            display: flex;
+            justify-content: center;
+            gap: 70px;
+            
+            }
+            
+            .centro{
+                display: block;
+                margin: auto;
+            }
+
+            
+
+
+
+
